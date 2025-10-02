@@ -1,0 +1,39 @@
+.a1{
+color: white;
+background-color: brown;
+width: 400px;
+height: 50px;
+text-align: center;
+
+margin:  20px auto;
+}
+.a2{
+  background-color: black;
+  border: 8px solid red;
+  margin: auto;
+  width: 700px;
+  height: 500px;
+}
+.a3{
+background-color: aqua;
+width: 650px;
+height: 200px;
+margin:  20px auto;
+
+}
+.a4{
+  font-size: 25px;
+  text-align: center;
+
+}
+.a5{
+background-color: aqua;
+margin: 500px,0,0,0 auto;
+width: 650px;
+height: 200px;}
+
+.a6{
+   font-size: 25px;
+  text-align: center;
+
+}
